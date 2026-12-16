@@ -131,7 +131,7 @@ One scheduling round is O(N log N + N·K) (N = 10 chickens, K = 3 seats); the 90
 
 ### Authors
 
-`[Your Name] ([Student No])` · Course: Real-Time Systems · Istanbul Sabahattin Zaim University · 2026–2027 Fall
+`Ibrahim Sabah Noori ALTEKREETI` · Course: Real-Time Programming · Istanbul Sabahattin Zaim University · 2026–2027 Fall
 
 ---
 
@@ -244,4 +244,4 @@ Bir çizelgeleme turu O(N log N + N·K) (N = 10 tavuk, K = 3 yuva); 90 saniyelik
 
 ### Yazar
 
-`[Ad Soyad] ([Öğrenci No])` · Ders: Gerçek Zamanlı Sistemler · İstanbul Sabahattin Zaim Üniversitesi · 2026–2027 Güz
+`Ibrahim Sabah Noori ALTEKREETI` · Ders: Gerçek Zamanlı Programlama · İstanbul Sabahattin Zaim Üniversitesi · 2026–2027 Güz
